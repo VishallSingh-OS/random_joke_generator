@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>All Manual Jokes</h2>
+  {% if jokes %}
+    <ul>
+      {% for joke in jokes %}
+        <li>{{ joke.content }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No jokes added yet.</p>
+  {% endif %}
+{% endblock %}
